@@ -1,0 +1,7 @@
+{
+  "name": "BI Svedala",
+  "description": "En modern katalog för biodlingstillbehör i Svedala. Hitta allt för din biodling, från bikupor till honungshantering.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

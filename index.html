@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>BI Svedala | Biodlingstillbehör</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --ui-scale: 1.1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html, body {
+        overflow-x: hidden;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        font-size: calc(20px * var(--ui-scale));
+        line-height: 1.6;
+      }
+      h1, h2, h3 {
+        font-family: 'Playfair Display', serif;
+      }
+      /* Custom yellow matching traditional beekeeping aesthetics */
+      .bg-bi-yellow { background-color: #ffce00; }
+      .text-bi-yellow { color: #ffce00; }
+      .border-bi-yellow { border-color: #ffce00; }
+      
+      /* Accessibility utilities */
+      .clickable-min-height {
+        min-height: 52px;
+      }
+      /* Custom scrollbar for better visibility */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #ffce00;
+        border-radius: 10px;
+        border: 2px solid #f1f1f1;
+      }
+
+      /* Prevent text overflow on small screens */
+      .text-wrap-balance {
+        text-wrap: balance;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+  </head>
+  <body class="bg-white text-stone-950 leading-relaxed selection:bg-bi-yellow selection:text-stone-900">
+    <div id="root"></div>
+  </body>
+</html>
