@@ -27,7 +27,6 @@ const App: React.FC = () => {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/:id" element={<CategoryPage />} />
-            <Route path="/skattning" element={<Navigate to="/honungshantering" replace />} />
           </Routes>
         </div>
         

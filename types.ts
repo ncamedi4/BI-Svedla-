@@ -24,6 +24,7 @@ export interface SearchResult {
 
 export interface SiteInfo {
   phone: string;
+  phone2: string;
   address: string;
   openingHours: string;
   openingNote: string;

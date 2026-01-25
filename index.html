@@ -7,11 +7,8 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
     <style>
-      :root {
-        --ui-scale: 1.1;
-      }
       * {
         box-sizing: border-box;
       }
@@ -23,37 +20,35 @@
       }
       body {
         font-family: 'Inter', sans-serif;
-        font-size: calc(20px * var(--ui-scale));
-        line-height: 1.6;
+        font-size: 16px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
       }
-      h1, h2, h3 {
+      h1 {
         font-family: 'Playfair Display', serif;
       }
-      /* Custom yellow matching traditional beekeeping aesthetics */
       .bg-bi-yellow { background-color: #ffce00; }
       .text-bi-yellow { color: #ffce00; }
       .border-bi-yellow { border-color: #ffce00; }
       
-      /* Accessibility utilities */
-      .clickable-min-height {
-        min-height: 52px;
-      }
-      /* Custom scrollbar for better visibility */
       ::-webkit-scrollbar {
-        width: 12px;
+        width: 10px;
       }
       ::-webkit-scrollbar-track {
-        background: #f1f1f1;
+        background: #f8f8f7;
       }
       ::-webkit-scrollbar-thumb {
         background: #ffce00;
-        border-radius: 10px;
-        border: 2px solid #f1f1f1;
+        border-radius: 5px;
       }
 
-      /* Prevent text overflow on small screens */
       .text-wrap-balance {
         text-wrap: balance;
+      }
+
+      *:focus-visible {
+        outline: 3px solid #ffce00;
+        outline-offset: 2px;
       }
     </style>
     <script type="importmap">
@@ -67,7 +62,7 @@
     }
     </script>
   </head>
-  <body class="bg-white text-stone-950 leading-relaxed selection:bg-bi-yellow selection:text-stone-900">
+  <body class="bg-[#fcfcfb] text-stone-900 selection:bg-bi-yellow selection:text-stone-900">
     <div id="root"></div>
   </body>
 </html>
