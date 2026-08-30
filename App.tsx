@@ -1,9 +1,11 @@
-import { HashRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+
+import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import React from 'react';
 import Topbar from './components/Topbar';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import StickyMobileCTA from './components/StickyMobileCTA';
+import CookieBanner from './components/CookieBanner';
 import Home from './pages/Home';
 import CategoryPage from './pages/CategoryPage';
 
@@ -32,6 +34,7 @@ const App: React.FC = () => {
         
         <Footer />
         <StickyMobileCTA />
+        <CookieBanner />
       </div>
     </Router>
   );

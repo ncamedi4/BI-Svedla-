@@ -30,6 +30,34 @@ const Footer: React.FC = () => {
             </p>
           </div>
         </div>
+
+        {/* Corporate Information Section */}
+        <div className="mt-12 pt-16 border-t border-white/10 w-full flex flex-col items-center gap-8">
+          <div className="space-y-2">
+            <h5 className="text-stone-400 text-sm font-black uppercase tracking-[0.3em]">Företagsinformation</h5>
+            <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-x-6 gap-y-2 text-stone-500 font-bold uppercase text-xs md:text-sm tracking-widest">
+              <span>Org.nr: 556362-8923</span>
+              <span className="hidden md:inline text-white/10">•</span>
+              <span>Svedala Skåne, Sverige</span>
+              <span className="hidden md:inline text-white/10">•</span>
+              <span>Innehar F-skattsedel</span>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-4 items-center">
+            <p className="text-stone-600 text-[11px] md:text-xs font-black uppercase tracking-[0.2em]">
+              &copy; 2026 Bi & Biodlingstillbehör i Svedala . Alla rättigheter förbehållna.
+            </p>
+            <div className="flex gap-4">
+              <button 
+                onClick={() => alert('Vår integritetspolicy uppdateras. Kontakta oss för information om hur vi hanterar dina personuppgifter.')}
+                className="text-stone-600 hover:text-bi-yellow text-[10px] font-black uppercase tracking-widest underline underline-offset-4 decoration-stone-800 transition-colors"
+              >
+                Integritetspolicy (GDPR)
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </footer>
   );
